@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lumoverso · Downloads</title>
+  <meta name="description" content="Baixe os apps do Lumoverso para Windows: Lumo, Sona e Prism. Depois de instalados, eles se atualizam sozinhos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --panel: #11131a;
+      --panel-2: #1a1d26;
+      --line: #262a36;
+      --text: #eef0f6;
+      --muted: #a3a9ba;
+      --accent: #7c5cff;
+      --accent-strong: #6a48f5;
+      --cyan: #72d6ff;
+    }
+    * { box-sizing: border-box; }
+    html { color-scheme: dark; }
+    body {
+      margin: 0;
+      background: radial-gradient(1200px 600px at 15% -10%, rgba(124, 92, 255, .18), transparent 60%),
+                  radial-gradient(900px 500px at 100% 0%, rgba(114, 214, 255, .10), transparent 55%),
+                  var(--bg);
+      color: var(--text);
+      font: 400 16px/1.55 Manrope, system-ui, -apple-system, "Segoe UI", sans-serif;
+      min-height: 100vh;
+    }
+    main { max-width: 1040px; margin: 0 auto; padding: 72px 24px 48px; }
+    header { margin-bottom: 48px; }
+    .wordmark {
+      font-weight: 300; font-size: clamp(40px, 7vw, 64px); letter-spacing: -.02em; margin: 0;
+      background: linear-gradient(90deg, var(--accent), var(--cyan));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .lead { color: var(--muted); font-size: 18px; max-width: 620px; margin: 12px 0 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; }
+    .card {
+      background: linear-gradient(180deg, var(--panel-2), var(--panel));
+      border: 1px solid var(--line); border-radius: 18px; padding: 24px;
+      display: flex; flex-direction: column; gap: 14px;
+    }
+    .card h2 { margin: 0; font-size: 24px; font-weight: 600; letter-spacing: -.01em; }
+    .card p { margin: 0; color: var(--muted); }
+    .meta { font: 400 12.5px/1.4 "JetBrains Mono", ui-monospace, monospace; color: var(--muted); min-height: 18px; }
+    .actions { display: flex; flex-direction: column; gap: 10px; margin-top: auto; }
+    .btn {
+      display: flex; justify-content: space-between; align-items: center; gap: 12px;
+      padding: 12px 16px; border-radius: 12px; text-decoration: none; font-weight: 600;
+      color: #fff; background: var(--accent-strong); border: 1px solid transparent;
+      transition: background .15s ease, border-color .15s ease;
+    }
+    .btn:hover { background: var(--accent); }
+    .btn.secondary { background: transparent; color: var(--text); border-color: var(--line); font-weight: 400; }
+    .btn.secondary:hover { border-color: var(--accent); }
+    .btn .size { font: 400 12px "JetBrains Mono", ui-monospace, monospace; opacity: .8; }
+    .btn:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+    .extra { font-size: 14px; color: var(--muted); }
+    .extra a { color: var(--cyan); }
+    footer { margin-top: 48px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); padding-top: 20px; }
+    footer p { margin: 6px 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1 class="wordmark">lumoverso</h1>
+      <p class="lead">Os apps do Lumoverso para Windows. Baixe uma vez: depois de instalados, eles conferem, baixam e avisam quando há versão nova.</p>
+    </header>
+
+    <section class="grid" aria-label="Apps">
+      <article class="card" data-tag="lumo">
+        <h2>Lumo</h2>
+        <p>Projeção para o culto: letras, Bíblia e mídia no telão, cifras para os músicos e preparo pelo celular. Funciona sem internet.</p>
+        <div class="meta" aria-live="polite"></div>
+        <div class="actions">
+          <a class="btn" data-asset="Lumo-Setup.exe" href="https://github.com/geovanelourenco/lumoverso/releases/download/lumo/Lumo-Setup.exe">Baixar o Lumo <span class="size"></span></a>
+          <a class="btn secondary" data-asset="LumoCompanion-Setup.exe" href="https://github.com/geovanelourenco/lumoverso/releases/download/lumo/LumoCompanion-Setup.exe">Lumo Companion (NDI e OSC no navegador) <span class="size"></span></a>
+        </div>
+        <p class="extra">Prefere sem instalar? Use no navegador em <a href="https://lumo.geovane.dev">lumo.geovane.dev</a>.</p>
+      </article>
+
+      <article class="card" data-tag="sona">
+        <h2>Sona</h2>
+        <p>Mesa de som em software: mix de transmissão independente, retorno para a mesa física e controle pela rede.</p>
+        <div class="meta" aria-live="polite"></div>
+        <div class="actions">
+          <a class="btn" data-asset="Sona-Setup.exe" href="https://github.com/geovanelourenco/lumoverso/releases/download/sona/Sona-Setup.exe">Baixar o Sona <span class="size"></span></a>
+          <a class="btn secondary" data-asset="Sona-Bridge-Setup.exe" href="https://github.com/geovanelourenco/lumoverso/releases/download/sona/Sona-Bridge-Setup.exe">Sona Bridge (computador do OBS ou de mídia) <span class="size"></span></a>
+        </div>
+        <p class="extra">Também: <a href="https://github.com/geovanelourenco/lumoverso/releases/download/sona/plugin-obs-sona-windows.zip">plugin do OBS</a> e <a href="https://github.com/geovanelourenco/lumoverso/releases/download/sona/sona-linha-de-comando-windows.zip">linha de comando</a>.</p>
+      </article>
+
+      <article class="card" data-tag="prism">
+        <h2>Prism</h2>
+        <p>Mesa de iluminação: cenas, roteiro do culto e controle pelo tablet. Começa sempre em saída simulada.</p>
+        <div class="meta" aria-live="polite"></div>
+        <div class="actions">
+          <a class="btn" data-asset="Prism-windows-x64.zip" href="https://github.com/geovanelourenco/lumoverso/releases/download/prism/Prism-windows-x64.zip">Baixar o Prism (portátil) <span class="size"></span></a>
+        </div>
+        <p class="extra">Extraia a pasta inteira e abra <strong>Iniciar Prism.bat</strong>. Não precisa instalar nada.</p>
+      </article>
+    </section>
+
+    <footer>
+      <p>Os instaladores ainda não são assinados: na primeira vez o Windows pode mostrar “O Windows protegeu o computador”. Clique em <em>Mais informações</em> e depois em <em>Executar assim mesmo</em>.</p>
+      <p>Todas as versões ficam em <a href="https://github.com/geovanelourenco/lumoverso/releases" style="color: var(--cyan)">Releases</a>.</p>
+    </footer>
+  </main>
+
+  <script>
+    // Mostra quando cada app foi publicado e o tamanho de cada arquivo. Sem resposta da API, os links continuam valendo.
+    const fmtSize = (b) => (b >= 1e6 ? (b / 1e6).toFixed(0) + ' MB' : Math.max(1, Math.round(b / 1e3)) + ' KB');
+    const fmtDate = (s) => new Date(s).toLocaleDateString('pt-BR', { day: 'numeric', month: 'short', year: 'numeric' });
+    document.querySelectorAll('.card[data-tag]').forEach(async (card) => {
+      try {
+        const res = await fetch(`https://api.github.com/repos/geovanelourenco/lumoverso/releases/tags/${card.dataset.tag}`, { headers: { Accept: 'application/vnd.github+json' } });
+        if (!res.ok) return;
+        const rel = await res.json();
+        const assets = new Map((rel.assets || []).map((a) => [a.name, a]));
+        let newest = null;
+        card.querySelectorAll('[data-asset]').forEach((link) => {
+          const a = assets.get(link.dataset.asset);
+          if (!a) return;
+          link.querySelector('.size').textContent = fmtSize(a.size);
+          if (!newest || a.updated_at > newest) newest = a.updated_at;
+        });
+        if (newest) card.querySelector('.meta').textContent = 'Atualizado em ' + fmtDate(newest);
+      } catch { /* sem rede ou limite da API: fica só com os links */ }
+    });
+  </script>
+</body>
+</html>
